@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-02",
-  "checkedAt": "2026-12-02T01:36:22.513Z",
-  "lastSuccessAt": "2026-12-02T01:36:22.513Z",
+  "date": "2026-12-03",
+  "checkedAt": "2026-12-03T00:23:32.653Z",
+  "lastSuccessAt": "2026-12-03T00:23:32.653Z",
   "successfulSources": [
     "abc",
     "agenciabrasil",
@@ -17,7 +17,6 @@
     "icij",
     "kff",
     "kyivindependent",
-    "merco",
     "mongabay",
     "nasa",
     "propublica",
