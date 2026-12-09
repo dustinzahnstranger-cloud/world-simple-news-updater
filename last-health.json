@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-08",
-  "checkedAt": "2026-12-08T00:24:46.809Z",
-  "lastSuccessAt": "2026-12-08T00:24:46.809Z",
+  "date": "2026-12-09",
+  "checkedAt": "2026-12-09T00:24:31.748Z",
+  "lastSuccessAt": "2026-12-09T00:24:31.748Z",
   "successfulSources": [
     "abc",
     "agenciabrasil",
@@ -19,6 +19,7 @@
     "kyivindependent",
     "merco",
     "mongabay",
+    "nasa",
     "propublica",
     "publicdomain",
     "ukrinform"
