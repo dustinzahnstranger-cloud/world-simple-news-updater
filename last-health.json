@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-16",
-  "checkedAt": "2026-12-16T00:14:00.346Z",
-  "lastSuccessAt": "2026-12-16T00:14:00.346Z",
+  "date": "2026-12-17",
+  "checkedAt": "2026-12-17T00:05:30.876Z",
+  "lastSuccessAt": "2026-12-17T00:05:30.876Z",
   "successfulSources": [
     "abc",
     "agenciabrasil",
@@ -22,7 +22,6 @@
     "mongabay",
     "nasa",
     "propublica",
-    "publicdomain",
     "ukrinform"
   ]
 }
