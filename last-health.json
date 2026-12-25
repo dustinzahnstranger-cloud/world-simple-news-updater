@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-24",
-  "checkedAt": "2026-12-24T01:38:52.806Z",
-  "lastSuccessAt": "2026-12-24T01:38:52.806Z",
+  "date": "2026-12-25",
+  "checkedAt": "2026-12-25T00:40:08.312Z",
+  "lastSuccessAt": "2026-12-25T00:40:08.312Z",
   "successfulSources": [
     "abc",
     "agenciabrasil",
@@ -12,7 +12,6 @@
     "ecb",
     "federalreserve",
     "france24",
-    "gv",
     "hongkong",
     "icij",
     "joho-todai",
@@ -20,9 +19,7 @@
     "kyivindependent",
     "merco",
     "mongabay",
-    "nasa",
     "propublica",
-    "ukrinform",
-    "undark"
+    "ukrinform"
   ]
 }
