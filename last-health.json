@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-25",
-  "checkedAt": "2026-12-25T00:40:08.312Z",
-  "lastSuccessAt": "2026-12-25T00:40:08.312Z",
+  "date": "2026-12-26",
+  "checkedAt": "2026-12-26T03:23:57.106Z",
+  "lastSuccessAt": "2026-12-26T03:23:57.106Z",
   "successfulSources": [
     "abc",
     "agenciabrasil",
@@ -12,6 +12,7 @@
     "ecb",
     "federalreserve",
     "france24",
+    "gv",
     "hongkong",
     "icij",
     "joho-todai",
