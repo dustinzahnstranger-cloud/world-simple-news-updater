@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-28",
-  "checkedAt": "2026-12-28T00:20:44.987Z",
-  "lastSuccessAt": "2026-12-28T00:20:44.987Z",
+  "date": "2026-12-29",
+  "checkedAt": "2026-12-29T01:11:53.429Z",
+  "lastSuccessAt": "2026-12-29T01:11:53.429Z",
   "successfulSources": [
     "abc",
     "agenciabrasil",
@@ -10,7 +10,6 @@
     "conversationafrica",
     "dw",
     "ecb",
-    "federalreserve",
     "france24",
     "gv",
     "hongkong",
@@ -22,6 +21,7 @@
     "mongabay",
     "propublica",
     "publicdomain",
-    "ukrinform"
+    "ukrinform",
+    "undark"
   ]
 }
